@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cloud-Native E-Commerce DevOps Platform
 
 ## 📋 Overview
@@ -234,3 +235,6 @@ Educational Purpose - Free to use for learning and interviews.
 ---
 
 **⭐ Star this repo if you found it helpful for your DevOps journey!**
+=======
+# cloud-native-ecommerce-devops
+>>>>>>> 1ef009144a6750fc33f480cc9a613c41c687ad21
